@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-/* ========== 1. COLORS ========== */
 :root {
     --blue: #0866e8;
     --dark: #0b1233;
@@ -10,14 +9,12 @@
     --bg: #fbfdff;
 }
 
-/* ========== 2. BASIC RESET ========== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Screen ke size ke saath poora page chhota-bada hoga */
 html {
     font-size: clamp(11px, 1.04vw, 18px);
     scroll-behavior: smooth;
@@ -35,7 +32,6 @@ a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 img { max-width: 100%; display: block; }
 
-/* ========== 3. HEADER ========== */
 header {
     position: sticky;
     top: 0;
@@ -76,10 +72,9 @@ nav a {
 nav a:hover,
 nav li:first-child a {
     color: var(--blue);
-    box-shadow: inset 0 -3px 0 var(--blue);   /* neeche wali blue line */
+    box-shadow: inset 0 -3px 0 var(--blue);
 }
 
-/* ========== 4. BUTTONS (sab ek jaise) ========== */
 .nav-button,
 .hero-button,
 .hero-button-secondary,
@@ -94,7 +89,6 @@ nav li:first-child a {
     white-space: nowrap;
 }
 
-/* Button ke aage arrow */
 .nav-button::after,
 .hero-button::after,
 .project-info a::after,
@@ -105,7 +99,6 @@ nav li:first-child a {
 
 .nav-button { padding: 0.65rem 1.15rem; font-size: 0.95rem; }
 
-/* ========== 5. HERO SECTION ========== */
 #home {
     position: relative;
     height: 22rem;
@@ -118,7 +111,6 @@ nav li:first-child a {
     overflow: hidden;
 }
 
-/* Left aur right ke halke blue shapes */
 #home::before,
 #home::after {
     content: "";
@@ -178,7 +170,6 @@ nav li:first-child a {
     margin-top: 0.6rem;
 }
 
-/* Dono hero buttons wala div */
 .hero-content + div {
     grid-column: 1;
     display: flex;
@@ -198,7 +189,6 @@ nav li:first-child a {
     color: var(--dark);
 }
 
-/* Right side: photo aur blue circle */
 .hero-image {
     grid-column: 2;
     grid-row: 1 / 3;
@@ -221,7 +211,6 @@ nav li:first-child a {
     z-index: -1;
 }
 
-/* Photo ke paas wali 3 choti blue lines */
 .hero-image::after {
     content: "";
     position: absolute;
@@ -240,7 +229,6 @@ nav li:first-child a {
     object-fit: contain;
 }
 
-/* ========== 6. ABOUT + SKILLS ========== */
 #About {
     display: grid;
     grid-template-columns: 1.9fr 1fr;
@@ -262,7 +250,6 @@ nav li:first-child a {
     border-radius: 0.8rem;
 }
 
-/* Heading ke upar choti blue line */
 .about-text h2::before,
 .skills-content h2::before {
     content: "";
@@ -304,7 +291,6 @@ nav li:first-child a {
 
 .skills-content img { width: 3rem; height: 3rem; object-fit: contain; }
 
-/* ========== 7. PROJECTS ========== */
 #projects {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -313,7 +299,7 @@ nav li:first-child a {
 }
 
 #projects h2 {
-    grid-column: 1 / -1;          /* heading poori line lega */
+    grid-column: 1 / -1;
     display: flex;
     align-items: center;
     gap: 0.8rem;
@@ -359,7 +345,6 @@ nav li:first-child a {
 .project-info p { font-size: 0.95rem; line-height: 1.35; margin: 0.4rem 0 0.7rem; }
 .project-info a { padding: 0.4rem 1.1rem; font-size: 0.85rem; }
 
-/* ========== 8. CONTACT ========== */
 #contact {
     display: flex;
     flex-wrap: wrap;
@@ -379,7 +364,6 @@ nav li:first-child a {
 
 #contact > p { width: 100%; font-size: 1rem; margin-bottom: 0.5rem; }
 
-/* Email, GitHub, WhatsApp */
 .contact-details a,
 #contact > a:not(.contact-button) {
     display: flex;
@@ -401,7 +385,6 @@ nav li:first-child a {
 #contact > a img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
 .contact-details img { width: 1.9rem; height: 1.9rem; object-fit: contain; }
 
-/* Social icons right side me */
 .Social-link {
     display: flex;
     gap: 1rem;
@@ -418,7 +401,6 @@ nav li:first-child a {
     padding: 0.8rem 1.3rem;
 }
 
-/* ========== 9. FOOTER ========== */
 footer {
     position: relative;
     display: flex;
@@ -438,7 +420,6 @@ footer p:last-child {
 
 footer span { margin: 0 0.3rem; }
 
-/* ========== 10. HOVER EFFECT ========== */
 .nav-button:hover,
 .hero-button:hover,
 .project-info a:hover,
@@ -446,7 +427,6 @@ footer span { margin: 0 0.3rem; }
     background: #0452bd;
 }
 
-/* ========== 11. TABLET (1200px se chhoti screen) ========== */
 @media (max-width: 1200px) {
     html { font-size: 14px; }
 
@@ -478,7 +458,6 @@ footer span { margin: 0 0.3rem; }
     .Social-link { margin-left: 0; }
 }
 
-/* ========== 12. MOBILE (700px se chhoti screen) ========== */
 @media (max-width: 700px) {
     html { scroll-padding-top: 0; }
 
@@ -494,7 +473,6 @@ footer span { margin: 0 0.3rem; }
     nav ul { justify-content: center; flex-wrap: wrap; gap: 1.2rem; }
     nav a { line-height: 2.5rem; }
 
-    /* Sab kuch ek column me */
     #home { grid-template-columns: 1fr; padding: 1.5rem 1.2rem 0; text-align: center; }
     .hero-name { font-size: 2.6rem; }
     .hero-subtitle { font-size: 1.5rem; }
